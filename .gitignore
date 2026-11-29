@@ -1,0 +1,34 @@
+# Байт-код та кеш Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# Віртуальні середовища
+venv/
+.venv/
+env/
+ENV/
+.conda/
+
+# Тимчасові файли тестування та лінтерів
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Налаштування IDE (залишаємо лише launch.json для ЛБ)
+.vscode/*
+!.vscode/launch.json
+.idea/
+*.swp
+*.swo
+
+# Системні файли Windows / macOS / Linux
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
